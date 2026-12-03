@@ -43,7 +43,7 @@ Both benchmarks use **fixed and disjoint base/novel class splits** and are evalu
 - Action labels are directly inherited from the corresponding bounding-box annotations
 
 **Statistics**
-- **#clips:** 135,706
+- **#clips:** 126,378
 - **#classes:** 15
 - **Base / Novel split:** 8 / 7
 
